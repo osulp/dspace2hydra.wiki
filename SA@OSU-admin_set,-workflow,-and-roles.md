@@ -6,4 +6,5 @@ For terms used in Hyrax:
 - workflow roles: A user should be granted a workflow role in order to approve a work 
 
 Steps of adding workflow to admin_set:
-Login to SA@OSU as administrator, click 'Administrative Sets' on the left pane, select the admin_set, and then click 'Edit' in the 'View Set' page. Use the last tab of the edit page called 'Workflow' to attach one workflow (e.g., One-step mediated deposit workflow) and save.
+1. Login to SA@OSU as administrator, click 'Administrative Sets' on the left pane, select the admin_set, and then click 'Edit' in the 'View Set' page. 
+2. Use the last tab of the edit page called 'Workflow' to attach one workflow (e.g., One-step mediated deposit workflow) and save.
