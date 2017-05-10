@@ -1,6 +1,6 @@
 ### Using batch DSpace metadata editing tool
 * export metadata of one Dspace collection:
-/bin/dspace metadata-export -f /path_to_dir/export_name.csv -i /collection/handle
+> /bin/dspace metadata-export -f /path_to_dir/export_name.csv -i /collection/handle
 * export metadata of all items in the repository
 /bin/dspace metadata-export -f /path_to_dir/export_name.csv
 ### Using postgres queries 
