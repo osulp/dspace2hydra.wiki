@@ -10,4 +10,4 @@
 ### Export Bags
 * Admin UI: https://wiki.duraspace.org/display/DSDOC4x/Curation+System#CurationSystem-IntheadminUI
 * Command line: https://wiki.duraspace.org/display/DSDOC4x/Curation+System#CurationSystem-Onthecommandline
-bin/dspace curate -t transmitaip -i 1957/60137 -v
+  * bin/dspace curate -t transmitaip -i 1957/60137 -v
